@@ -1,0 +1,2 @@
+# pausal
+Finansijskiputnik-aplikacija paušal
